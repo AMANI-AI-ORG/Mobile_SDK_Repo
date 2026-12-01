@@ -13,6 +13,9 @@ let BioMatchCheckSum = "36e12282ea1671d5e9c34e3a3265715020412552335e0fee6782f19f
 let AmaniSpeechVerifierVersion = "1.0.3"
 let AmaniSpeechVerifierCheckSum = "7c0a64822d94500074fca009c145c3a995ed14125122144e7c463906c89d234e"
 
+let PoseEstimationV2Version = "0.0.0"
+let PoseEstimationV2Checksum = "PLACEHOLDER_CHECKSUM_SET_BY_FIRST_RELEASE"
+
 let package = Package(
   name: "AmaniRepo",
   defaultLocalization: "en",
@@ -35,6 +38,10 @@ let package = Package(
     .library(
       name: "AmaniSpeechVerifier",
       targets: ["AmaniSpeechVerifierBundle"]
+    ),
+    .library(
+      name: "AmaniPoseEstimationV2",
+      targets: ["AmaniPoseEstimationV2Bundle"]
     ),
   ],
   dependencies: [
@@ -105,6 +112,21 @@ let package = Package(
       name: "AmaniSpeechVerifierBundle",
       dependencies: [
         "AmaniSpeechVerifier"
+      ]
+    ),
+    .binaryTarget(
+      name: "AmaniPoseEstimationV2",
+      url: "https://github.com/AmaniTechnologiesLtd/Public-IOS-SDK/blob/main/Carthage/AmaniPoseEstimationV2/v\(PoseEstimationV2Version)/AmaniPoseEstimationV2.xcframework.zip?raw=true",
+      checksum: "\(PoseEstimationV2Checksum)"
+    ),
+    .target(
+      name: "AmaniPoseEstimationV2Bundle",
+      dependencies: [
+        "AmaniPoseEstimationV2",
+        "AmaniSDK"
+      ],
+      linkerSettings: [
+        .linkedFramework("ARKit"),
       ]
     )
   ]
