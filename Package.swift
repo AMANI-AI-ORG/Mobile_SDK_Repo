@@ -4,8 +4,8 @@ import PackageDescription
 let CoreVersion = "3.7.13"
 let CoreChecksum = "3dcc66855fd8e1a9b69d5a7afd554aa60b899c351d4cc912009140c2fd8565bd"
 
-let VideoVersion = "2.2.0"
-let VideoCheckSum = "a8679d735e4fb24f8c2ad0f2ea1cf92e10206f3cd009ec0ba8896366a2ac8d71"
+let VideoVersion = "2.3.0"
+let VideoCheckSum = "bec94753566973c14396d5cc5e7d8f3885a3fa3eda709634bc749fb6733aa2f9"
 
 let BioMatchVersion = "1.2.0"
 let BioMatchCheckSum = "36e12282ea1671d5e9c34e3a3265715020412552335e0fee6782f19f00241178"
