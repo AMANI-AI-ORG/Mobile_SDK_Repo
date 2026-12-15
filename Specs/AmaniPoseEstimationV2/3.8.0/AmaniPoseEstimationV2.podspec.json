@@ -1,0 +1,28 @@
+{
+  "name": "AmaniPoseEstimationV2",
+  "version": "3.8.0",
+  "license": {
+    "type": "Copyright",
+    "text": "\t\t\t\t\t\t\t\t\t\t\t\t\t\tCopyright 2022\n\t\t\t\t\t\t\t\t\t\t\t\t\t\tAmani Ai AŞ.\n"
+  },
+  "swift_versions": "5.0",
+  "requires_arc": true,
+  "homepage": "http://www.amani.ai/",
+  "authors": {
+    "Amani Ai": "admin@amani.ai"
+  },
+  "summary": "Amani Pose Estimation v2 (ARKit/TrueDepth) add-on for AmaniSDK.",
+  "description": "Optional add-on module for AmaniSDK that provides the ARKit/TrueDepth based pose estimation v2 capture flow. Only needed by apps that call PoseEstimation.v2 - apps that only use v1/basic selfie capture should not add this dependency, so their binary never links ARKit.",
+  "source": {
+    "http": "https://github.com/AmaniTechnologiesLtd/Public-IOS-SDK/blob/main/Carthage/AmaniPoseEstimationV2/v3.8.0/AmaniPoseEstimationV2.xcframework.zip?raw=true"
+  },
+  "documentation_url": "https://github.com/AmaniTechnologiesLtd/IOS_SDK_V2_Public",
+  "platforms": {
+    "ios": "13.0"
+  },
+  "vendored_frameworks": "AmaniPoseEstimationV2.xcframework",
+  "frameworks": "ARKit",
+  "dependencies": {
+    "AmaniSDK": ["= 3.8.0"]
+  }
+}

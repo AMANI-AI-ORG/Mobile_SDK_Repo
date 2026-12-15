@@ -1,8 +1,12 @@
 // swift-tools-version:5.3
 import PackageDescription
 
-let CoreVersion = "3.7.13"
-let CoreChecksum = "3dcc66855fd8e1a9b69d5a7afd554aa60b899c351d4cc912009140c2fd8565bd"
+let CoreVersion = "3.8.0"
+let CoreChecksum = "bf6465c29082cc51f65791ea0ac644fc10be26bd38227ffb07c139782bd25692"
+
+// Filled by the release workflow when the first V2 archive is published.
+let PoseEstimationV2Version = "3.8.0"
+let PoseEstimationV2Checksum = "76c1beea5cdd8fdd097e2bd39dddd0e45752bfaae2911ea5399cde1267e218eb"
 
 let VideoVersion = "2.3.0"
 let VideoCheckSum = "bec94753566973c14396d5cc5e7d8f3885a3fa3eda709634bc749fb6733aa2f9"
@@ -23,6 +27,10 @@ let package = Package(
     .library(
       name: "AmaniSDK",
       targets: ["AmaniSDKBundle"]
+    ),
+    .library(
+      name: "AmaniPoseEstimationV2",
+      targets: ["AmaniPoseEstimationV2Bundle"]
     ),
     .library(
       name: "AmaniVideoSDK",
@@ -71,6 +79,21 @@ let package = Package(
       name: "AmaniSDK",
       url: "https://github.com/AmaniTechnologiesLtd/Public-IOS-SDK/blob/main/Carthage/AmaniSDK/v\(CoreVersion)/AmaniSDK.xcframework.zip?raw=true",
       checksum: "\(CoreChecksum)"
+    ),
+    .binaryTarget(
+      name: "AmaniPoseEstimationV2",
+      url: "https://github.com/AMANI-AI-ORG/Public-IOS-SDK/blob/main/Carthage/AmaniPoseEstimationV2/v\(PoseEstimationV2Version)/AmaniPoseEstimationV2.xcframework.zip?raw=true",
+      checksum: PoseEstimationV2Checksum
+    ),
+    .target(
+      name: "AmaniPoseEstimationV2Bundle",
+      dependencies: [
+        "AmaniSDKBundle",
+        "AmaniPoseEstimationV2"
+      ],
+      linkerSettings: [
+        .linkedFramework("ARKit")
+      ]
     ),
     .binaryTarget(
       name: "AmaniBioMatch",
