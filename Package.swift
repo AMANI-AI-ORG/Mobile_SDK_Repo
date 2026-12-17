@@ -8,8 +8,8 @@ let CoreChecksum = "bf6465c29082cc51f65791ea0ac644fc10be26bd38227ffb07c139782bd2
 let PoseEstimationV2Version = "3.8.0"
 let PoseEstimationV2Checksum = "76c1beea5cdd8fdd097e2bd39dddd0e45752bfaae2911ea5399cde1267e218eb"
 
-let VideoVersion = "2.3.0"
-let VideoCheckSum = "bec94753566973c14396d5cc5e7d8f3885a3fa3eda709634bc749fb6733aa2f9"
+let VideoVersion = "2.3.1"
+let VideoCheckSum = "9c3878e7a2e443606728314288794be761230722a6df02a84c09d0b44b43d9a6"
 
 let BioMatchVersion = "1.2.0"
 let BioMatchCheckSum = "36e12282ea1671d5e9c34e3a3265715020412552335e0fee6782f19f00241178"
