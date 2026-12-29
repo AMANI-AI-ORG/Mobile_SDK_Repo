@@ -1,8 +1,8 @@
 // swift-tools-version:5.3
 import PackageDescription
 
-let CoreVersion = "3.8.0"
-let CoreChecksum = "bf6465c29082cc51f65791ea0ac644fc10be26bd38227ffb07c139782bd25692"
+let CoreVersion = "3.8.1"
+let CoreChecksum = "318fc521d3ce48e57becf6ff92a82524f9a73e0cabefc8fe547be85dde073c6e"
 
 // Filled by the release workflow when the first V2 archive is published.
 let PoseEstimationV2Version = "3.8.0"
