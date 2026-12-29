@@ -5,8 +5,8 @@ let CoreVersion = "3.8.1"
 let CoreChecksum = "318fc521d3ce48e57becf6ff92a82524f9a73e0cabefc8fe547be85dde073c6e"
 
 // Filled by the release workflow when the first V2 archive is published.
-let PoseEstimationV2Version = "3.8.0"
-let PoseEstimationV2Checksum = "76c1beea5cdd8fdd097e2bd39dddd0e45752bfaae2911ea5399cde1267e218eb"
+let PoseEstimationV2Version = "3.8.1"
+let PoseEstimationV2Checksum = "1b02a1a2fc8767476e7b827619ff16bd52d4f8af72fa39e11d0dfd531b749fd4"
 
 let VideoVersion = "2.3.1"
 let VideoCheckSum = "9c3878e7a2e443606728314288794be761230722a6df02a84c09d0b44b43d9a6"
